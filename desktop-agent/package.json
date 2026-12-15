@@ -1,0 +1,15 @@
+{
+  "name": "triggerx-desktop-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TriggerX Background OS Integration & Automation Daemon",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}
